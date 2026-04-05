@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.srt
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+_concat_list.txt
